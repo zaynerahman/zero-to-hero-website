@@ -655,4 +655,13 @@ body {
   text-align: left;
 
 }
+
+/* Reviews page header image */
+.reviews-hero-img {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    left: 0px;
+}
  
