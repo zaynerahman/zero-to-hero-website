@@ -59,6 +59,13 @@ body {
  color: #eaeaea;
  line-height: 1.4;
 }
+/* Move homepage tagline to the right */
+@media (min-width: 1024px) {
+    .homepage .main-tagline {
+        position: relative;
+        left: 80px;
+    }
+  }
 .topbar-right {
  display: flex;
  justify-content: flex-end;
