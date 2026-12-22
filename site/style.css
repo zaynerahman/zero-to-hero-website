@@ -1020,4 +1020,111 @@ body {
     color: #173568;
     box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
 }
- 
+ /* Juniors subject category graphics */
+
+.juniors-page .juniors-subject-img {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+    border-radius: 12px;
+}
+/* Juniors subject card alignment */
+
+.juniors-page .juniors-subject-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.juniors-page .juniors-subject-img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+}
+
+.juniors-page .juniors-subject-card p {
+    flex-grow: 1;
+}
+
+.juniors-page .juniors-subject-card .juniors-coming-soon {
+    margin-top: auto;
+}
+/* =========================================
+   ZERO TO HERO JUNIORS - 11 PLUS MATHS
+   ========================================= */
+
+.juniors-maths-page .maths-intro {
+    background: linear-gradient(135deg, #08265c, #1758b8);
+    border: 2px solid #ffdb65;
+}
+
+.juniors-maths-page .maths-banner-img {
+    display: block;
+    width: 350px;
+    max-width: 90%;
+    height: auto;
+    margin: 0 auto 25px;
+}
+
+.juniors-maths-page .course-card {
+    border-top: 5px solid #3478f6;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.juniors-maths-page .course-card .juniors-icon {
+    font-size: 48px;
+}
+
+.juniors-maths-page .course-card .juniors-coming-soon {
+    margin-top: auto;
+}
+
+.juniors-maths-page .juniors-mock-section {
+    background: linear-gradient(135deg, #08265c, #1758b8);
+}
+
+.juniors-maths-page .juniors-motivation {
+    background: linear-gradient(135deg, #123c91, #2563eb);
+}
+
+@media (max-width: 600px) {
+
+    .juniors-maths-page .maths-banner-img {
+        width: 250px;
+    }
+
+}
+/* 11 Plus Maths header illustration */
+
+.juniors-maths-page .maths-hero-img {
+    width: 450px;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    top: 95px;
+    left: 0px;
+}
+/* Juniors subject navigation buttons */
+
+.juniors-page .juniors-subject-button {
+    display: inline-block;
+    background: linear-gradient(135deg, #ffdf65, #ffb800);
+    color: #173568;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    margin-top: auto;
+    transition: 0.25s ease;
+}
+
+.juniors-page .juniors-subject-button:hover {
+    background: #173568;
+    color: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
