@@ -1128,3 +1128,156 @@ body {
     color: #ffffff;
     box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
 }
+/* =========================================
+   JUNIORS MATHS - ARITHMETIC LEARNING MODULE
+   ========================================= */
+
+.arithmetic-page .arithmetic-container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+    color: #173568;
+}
+
+.arithmetic-page .arithmetic-container > h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 15px;
+}
+
+.arithmetic-page .arithmetic-intro {
+    text-align: center;
+    line-height: 1.7;
+    margin-bottom: 30px;
+}
+
+/* Individual lesson cards */
+
+.arithmetic-page .arithmetic-lesson {
+    background: #ffffff;
+    border-radius: 16px;
+    border-left: 6px solid #3478f6;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    line-height: 1.8;
+}
+
+.arithmetic-page .lesson-number {
+    display: inline-block;
+    background: #173568;
+    color: #ffffff;
+    padding: 5px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.arithmetic-page .arithmetic-lesson h2 {
+    color: #173568;
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+/* Worked examples */
+
+.arithmetic-page .worked-example {
+    background: #edf4ff;
+    border: 1px solid #b6d1ff;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+}
+
+.arithmetic-page .worked-example h3 {
+    color: #1758b8;
+    margin-top: 0;
+}
+
+/* Hero tips */
+
+.arithmetic-page .hero-tip {
+    background: #fff5ce;
+    border-left: 5px solid #ffbf00;
+    border-radius: 8px;
+    padding: 15px 20px;
+    margin-top: 20px;
+    color: #594300;
+    font-weight: 600;
+}
+
+/* Practice questions */
+
+.arithmetic-page .practice-questions {
+    padding-left: 30px;
+    line-height: 1.8;
+}
+
+.arithmetic-page .practice-questions li {
+    margin-bottom: 15px;
+}
+
+/* Expandable answer boxes */
+
+.arithmetic-page .answer-box {
+    background: #eaf8ee;
+    border: 1px solid #83c997;
+    border-radius: 10px;
+    padding: 18px;
+    margin-top: 25px;
+    color: #175c30;
+}
+
+.arithmetic-page .answer-box summary {
+    cursor: pointer;
+    font-weight: 800;
+    font-size: 17px;
+}
+
+.arithmetic-page .answer-box li {
+    margin-bottom: 10px;
+}
+
+/* Hero challenge */
+
+.arithmetic-page .hero-challenge-box {
+    background: linear-gradient(135deg, #08265c, #1758b8);
+    color: #ffffff;
+    border: 2px solid #ffdb65;
+    border-radius: 18px;
+    padding: 30px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.arithmetic-page .hero-challenge-box h2 {
+    color: #ffdb65;
+    text-align: center;
+}
+
+.arithmetic-page .hero-challenge-box > p {
+    text-align: center;
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .arithmetic-page .arithmetic-container {
+        padding: 0 12px;
+    }
+
+    .arithmetic-page .arithmetic-lesson {
+        padding: 20px;
+    }
+
+    .arithmetic-page .hero-challenge-box {
+        padding: 20px;
+    }
+
+    .arithmetic-page .arithmetic-lesson h2 {
+        font-size: 22px;
+    }
+
+}
