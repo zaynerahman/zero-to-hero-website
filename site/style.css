@@ -1281,3 +1281,88 @@ body {
     }
 
 }
+/* =========================================
+   JUNIORS DOWNLOADABLE WORKSHEETS
+   ========================================= */
+
+.juniors-page .worksheet-card {
+    background: linear-gradient(135deg, #edf4ff, #ffffff);
+    border: 2px solid #3478f6;
+    border-radius: 18px;
+    padding: 30px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+}
+
+.juniors-page .worksheet-badge {
+    display: inline-block;
+    background: #ffdb65;
+    color: #173568;
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.juniors-page .worksheet-card h2 {
+    color: #173568;
+    margin: 20px 0 15px;
+}
+
+.juniors-page .worksheet-info {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+}
+
+.juniors-page .worksheet-info span {
+    background: #ffffff;
+    border: 1px solid #b6d1ff;
+    border-radius: 8px;
+    padding: 10px 15px;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.juniors-page .worksheet-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.juniors-page .worksheet-answer-button {
+    display: inline-block;
+    background: #16834b;
+    color: #ffffff;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.25s ease;
+}
+
+.juniors-page .worksheet-answer-button:hover {
+    background: #105c35;
+    color: #ffffff;
+}
+
+.juniors-page .worksheet-note {
+    font-size: 14px;
+    color: #52647a;
+    font-style: italic;
+}
+
+@media (max-width: 600px) {
+    .juniors-page .worksheet-card {
+        padding: 20px;
+    }
+
+    .juniors-page .worksheet-buttons {
+        flex-direction: column;
+    }
+}
