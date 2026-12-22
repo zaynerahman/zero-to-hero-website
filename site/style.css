@@ -115,8 +115,8 @@ body {
 .homepage-top-text-overlay {
  position: absolute;
  top: 18px;
- right: 250px;
- width: 350px;
+ right: 450px;
+ width: 400px;
  height: auto;
  z-index: 5;
  pointer-events: none;
@@ -663,5 +663,361 @@ body {
     height: auto;
     position: relative;
     left: 0px;
+}
+
+/* =========================================
+   ZERO TO HERO JUNIORS PAGE
+   ========================================= */
+
+.juniors-page {
+    background: #f5f8ff;
+}
+
+/* Header illustration */
+
+.juniors-page .juniors-hero-img {
+    width: 280px;
+    max-width: 100%;
+    height: auto;
+    position: relative;
+    left: 0;
+    top: 85px;
+}
+
+/* Introductory hero section */
+
+.juniors-page .juniors-intro {
+    background: linear-gradient(135deg, #123c91, #5936b4);
+    color: #ffffff;
+    padding: 50px 25px;
+    border-radius: 20px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.juniors-page .juniors-intro h1 {
+    font-size: clamp(32px, 5vw, 48px);
+    font-weight: 800;
+    color: #ffffff;
+    margin: 15px 0;
+}
+
+.juniors-page .juniors-intro h2 {
+    font-size: 28px;
+    color: #ffdb65;
+    margin-bottom: 20px;
+}
+
+.juniors-page .juniors-intro p {
+    max-width: 950px;
+    margin: 15px auto;
+    font-size: 17px;
+    line-height: 1.8;
+    color: #ffffff;
+}
+
+/* Learning label */
+
+.juniors-page .juniors-label {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    color: #ffffff;
+    padding: 10px 22px;
+    border-radius: 30px;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* Main navigation buttons */
+
+.juniors-page .juniors-buttons {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.juniors-page .juniors-buttons .cta-button {
+    background: #ffdb65;
+    color: #173568;
+    border-radius: 10px;
+    font-weight: 700;
+    padding: 13px 22px;
+    margin: 0;
+    transition: transform 0.25s ease,
+                background 0.25s ease;
+}
+
+.juniors-page .juniors-buttons .cta-button:hover {
+    background: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* Subject category grid */
+
+.juniors-page .juniors-subject-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+    margin: 30px auto;
+    max-width: 1250px;
+}
+
+/* Individual subject cards */
+
+.juniors-page .juniors-subject-card {
+    padding: 30px 22px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    border-top: 6px solid;
+    transition: transform 0.25s ease,
+                box-shadow 0.25s ease;
+}
+
+.juniors-page .juniors-subject-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.juniors-page .juniors-subject-card h3 {
+    font-size: 22px;
+    color: #173568;
+    margin: 15px 0;
+}
+
+.juniors-page .juniors-subject-card p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #374151;
+}
+
+/* Maths card */
+
+.juniors-page .juniors-maths {
+    background: #eaf3ff;
+    border-color: #3478f6;
+}
+
+/* English card */
+
+.juniors-page .juniors-english {
+    background: #fff0f5;
+    border-color: #e75480;
+}
+
+/* Verbal reasoning card */
+
+.juniors-page .juniors-verbal {
+    background: #f1ebff;
+    border-color: #8b5cf6;
+}
+
+/* Non-verbal reasoning card */
+
+.juniors-page .juniors-nonverbal {
+    background: #e8faf0;
+    border-color: #22a06b;
+}
+
+/* Subject icons */
+
+.juniors-page .juniors-icon {
+    font-size: 65px;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+/* Coming Soon badges */
+
+.juniors-page .juniors-coming-soon {
+    display: inline-block;
+    background: #fff3cd;
+    color: #795500;
+    border: 1px solid #f0d77c;
+    border-radius: 25px;
+    padding: 8px 16px;
+    font-size: 13px;
+    font-weight: 700;
+    margin-top: 15px;
+}
+
+/* General section headings */
+
+.juniors-page .categories h2,
+.juniors-page .course-list h2 {
+    color: #173568;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.juniors-page .section-intro {
+    color: #475569;
+    max-width: 850px;
+    margin: 0 auto 25px;
+    text-align: center;
+    line-height: 1.7;
+}
+
+/* Learning resource cards */
+
+.juniors-page .course-card {
+    background: #ffffff;
+    color: #374151;
+    border-radius: 15px;
+    border: 1px solid #dce5f2;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+    transition: transform 0.25s ease;
+}
+
+.juniors-page .course-card:hover {
+    transform: translateY(-4px);
+}
+
+.juniors-page .course-card h3 {
+    color: #173568;
+}
+
+.juniors-page .course-card p {
+    color: #374151;
+    line-height: 1.7;
+}
+
+/* Mock examination banner */
+
+.juniors-page .juniors-mock-section {
+    background: linear-gradient(135deg, #075985, #0f766e);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 45px 25px;
+    margin: 35px auto;
+}
+
+.juniors-page .juniors-mock-section h2,
+.juniors-page .juniors-mock-section p {
+    color: #ffffff;
+}
+
+/* Motivational banner */
+
+.juniors-page .juniors-motivation {
+    background: linear-gradient(135deg, #4327a0, #2563eb);
+    color: #ffffff;
+    border-radius: 20px;
+    padding: 45px 25px;
+    margin: 35px auto;
+}
+
+.juniors-page .juniors-motivation h2,
+.juniors-page .juniors-motivation p {
+    color: #ffffff;
+}
+
+.juniors-page .juniors-motivation .cta-button {
+    background: #ffdb65;
+    color: #173568;
+    font-weight: 700;
+}
+
+/* Tablet layout */
+
+@media (max-width: 1024px) {
+
+    .juniors-page .juniors-subject-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+/* Mobile layout */
+
+@media (max-width: 600px) {
+
+    .juniors-page .juniors-subject-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .juniors-page .juniors-intro {
+        padding: 30px 18px;
+        margin: 15px 10px;
+    }
+
+    .juniors-page .juniors-intro h1 {
+        font-size: 32px;
+    }
+
+    .juniors-page .juniors-intro h2 {
+        font-size: 23px;
+    }
+
+    .juniors-page .juniors-buttons {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .juniors-page .juniors-hero-img {
+        width: 180px;
+    }
+
+    .juniors-page .categories h2,
+    .juniors-page .course-list h2 {
+        font-size: 25px;
+    }
+
+    .juniors-page .juniors-mock-section,
+    .juniors-page .juniors-motivation {
+        margin: 20px 10px;
+    }
+
+}
+
+/* Reduced motion accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .juniors-page .juniors-subject-card,
+    .juniors-page .course-card,
+    .juniors-page .cta-button {
+        transition: none;
+    }
+
+    .juniors-page .juniors-subject-card:hover,
+    .juniors-page .course-card:hover,
+    .juniors-page .cta-button:hover {
+        transform: none;
+    }
+
+}
+/* Homepage Juniors navigation button */
+
+.homepage .topbar-right a[href="zero-to-hero-juniors.html"] {
+    background: linear-gradient(135deg, #ffdf65, #ffb800);
+    color: #173568;
+    border: 1px solid #ffe680;
+    box-shadow: 0 0 12px rgba(255, 215, 0, 0.45);
+}
+
+/* Homepage Juniors main button */
+
+.homepage .cta-button[href="zero-to-hero-juniors"] {
+    background: linear-gradient(135deg, #ffdf65, #ffb800);
+    color: #173568;
+    font-weight: 700;
+    box-shadow: 0 3px 10px rgba(255, 184, 0, 0.25);
+}
+
+/* Juniors button hover effects */
+
+.homepage .topbar-right a[href="zero-to-hero-juniors"]:hover,
+.homepage .cta-button[href="zero-to-hero-juniors"]:hover {
+    background: linear-gradient(135deg, #fff0a3, #ffd700);
+    color: #173568;
+    box-shadow: 0 0 15px rgba(255, 215, 0, 0.6);
 }
  
