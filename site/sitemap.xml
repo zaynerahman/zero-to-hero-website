@@ -2,115 +2,147 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
-    <loc>https://zerotohero.training/</loc>
+    <loc>https://www.zerotohero.training/</loc>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/about.html</loc>
+    <loc>https://www.zerotohero.training/about</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/contact.html</loc>
+    <loc>https://www.zerotohero.training/contact</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/course-finder.html</loc>
+    <loc>https://www.zerotohero.training/course-finder</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/guides.html</loc>
+    <loc>https://www.zerotohero.training/guides</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/privacy.html</loc>
+    <loc>https://www.zerotohero.training/privacy</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/disclosure.html</loc>
+    <loc>https://www.zerotohero.training/disclosure</loc>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/python-programming.html</loc>
+    <loc>https://www.zerotohero.training/python-programming</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/data-analytics.html</loc>
+    <loc>https://www.zerotohero.training/data-analytics</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/cybersecurity.html</loc>
+    <loc>https://www.zerotohero.training/cybersecurity</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/cloud-it-support.html</loc>
+    <loc>https://www.zerotohero.training/cloud-it-support</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/ai-machine-learning.html</loc>
+    <loc>https://www.zerotohero.training/ai-machine-learning</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/digital-marketing.html</loc>
+    <loc>https://www.zerotohero.training/digital-marketing</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/business-management.html</loc>
+    <loc>https://www.zerotohero.training/business-management</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/finance-investing.html</loc>
+    <loc>https://www.zerotohero.training/finance-investing</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/best-python-courses.html</loc>
+    <loc>https://www.zerotohero.training/best-python-courses</loc>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/best-data-analytics-courses.html</loc>
+    <loc>https://www.zerotohero.training/best-data-analytics-courses</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/best-digital-marketing-courses.html</loc>
+    <loc>https://www.zerotohero.training/best-digital-marketing-courses</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://zerotohero.training/best-business-courses.html</loc>
+    <loc>https://www.zerotohero.training/best-business-courses</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <!-- ZERO TO HERO JUNIORS -->
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/arithmetic/</loc>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/arithmetic/test-01</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/fractions/</loc>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
   </url>
