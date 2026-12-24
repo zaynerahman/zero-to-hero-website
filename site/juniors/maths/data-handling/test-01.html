@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free 11 Plus Maths Data Handling Interactive Test | Zero to Hero Juniors</title>
+
+<meta name="description" content="Practise 11 Plus Maths with a free interactive Data Handling test featuring 20 questions, visual charts, graphs, probability, automatic marking and worked solutions.">
+
+<link rel="canonical" href="https://www.zerotohero.training/juniors/maths/data-handling/test-01">
+
+<link rel="icon" type="image/png" href="/images/favicon.png">
+
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/juniors/css/juniors.css">
+
+<style>
+
+.geometry-diagram {
+    max-width: 500px;
+    margin: 20px auto;
+    padding: 15px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    color: #1e293b;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.geometry-diagram svg {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 300px;
+    margin: 0 auto;
+}
+
+.geometry-diagram[hidden] {
+    display: none;
+}
+
+</style>
+
+<script src="/juniors/maths/data-handling/test-01.js" defer></script>
+
+</head>
+
+<body class="juniors-page juniors-maths-page arithmetic-page maths-test-page">
+
+<header class="topbar">
+
+    <div class="topbar-left">
+        <img class="juniors-hero-img maths-hero-img"
+             src="/juniors/images/JuniorsMathsHero.png"
+             alt="Ibrahim and Sophia - Maths Superheroes">
+    </div>
+
+    <div class="topbar-center">
+
+        <div class="brand-badge">
+            <img class="brand-badge-img"
+                 src="/juniors/images/ZerotoHeroJuniorsBadge.png"
+                 alt="Zero to Hero Juniors badge">
+        </div>
+
+        <p class="main-tagline">
+            Building Tomorrow's Heroes — Learn, Practise, Believe and Achieve
+        </p>
+
+    </div>
+
+    <nav class="topbar-right" aria-label="Main navigation">
+
+        <a href="/">Home</a>
+        <a href="/juniors/">Juniors</a>
+        <a href="/juniors/maths/">Maths</a>
+        <a href="/juniors/maths/data-handling/">Data Handling</a>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- TEST INTRODUCTION -->
+
+<section class="hero juniors-intro maths-intro">
+
+    <span class="juniors-label">
+        INTERACTIVE MATHS TEST 01
+    </span>
+
+    <h1>Data Handling Test</h1>
+
+    <h2>Are You Ready to Become a Data Detective?</h2>
+
+    <p>
+        Join Ibrahim and Sophia on another mathematical mission.
+        Uncover hidden information, investigate charts and graphs,
+        discover patterns, calculate averages and explore probability
+        as you challenge yourself and discover your Maths Hero
+        achievement level.
+    </p>
+
+    <div class="test-information">
+
+        <span>📝 20 Questions</span>
+        <span>⏱️ 25 Minutes</span>
+        <span>🎯 Ages 9–11</span>
+        <span>⭐ Foundation to Intermediate</span>
+        <span>📊 Visual Charts &amp; Graphs</span>
+        <span>🏆 Instant Results</span>
+
+    </div>
+
+</section>
+
+
+<!-- TEST INSTRUCTIONS -->
+
+<section class="arithmetic-container" id="test-start">
+
+    <div class="test-panel">
+
+        <h2>📋 Your Mission Instructions</h2>
+
+        <ul class="test-instructions">
+
+            <li>Answer 20 multiple-choice Data Handling questions.</li>
+
+            <li>Select one answer for each question.</li>
+
+            <li>Study the tables, tally charts, pictograms, bar charts, line graphs and pie charts carefully.</li>
+
+            <li>Always check chart titles, labels, scales, units and pictogram keys before answering.</li>
+
+            <li>You have 25 minutes to complete the timed test.</li>
+
+            <li>You can move backwards and forwards between questions.</li>
+
+            <li>Try to complete the test without a calculator.</li>
+
+            <li>Each correct answer earns one mark.</li>
+
+            <li>There are no deductions for incorrect answers.</li>
+
+            <li>Review your results and worked solutions at the end.</li>
+
+        </ul>
+
+        <div class="hero-tip">
+            ⭐ Hero Tip: Think like a data detective!
+            Always read the labels, scales and keys before
+            interpreting a chart. Remember that the mean is
+            the total divided by the number of values, the
+            median is the middle value of an ordered list
+            (or the mean of the two middle values), the mode
+            is the most frequent value and the range is the
+            highest value minus the lowest value.
+        </div>
+
+        <div class="test-start-buttons">
+
+            <button id="start-test"
+                    class="test-primary-button"
+                    disabled>
+                🚀 Start Timed Test
+            </button>
+
+            <button id="start-untimed-test"
+                    class="test-secondary-button"
+                    disabled>
+                Practise Without Timer
+            </button>
+
+        </div>
+
+        <p class="test-note">
+            No registration required. Your answers are processed
+            within your browser.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTERACTIVE TEST AREA -->
+
+<section class="arithmetic-container"
+         id="test-area"
+         hidden>
+
+    <div class="test-status-bar">
+
+        <div>
+            <strong>Question</strong>
+            <span id="question-counter">1 of 20</span>
+        </div>
+
+        <div>
+            <strong>Answered</strong>
+            <span id="answered-counter">0 of 20</span>
+        </div>
+
+        <div>
+            <strong>Time Remaining</strong>
+            <span id="test-timer">25:00</span>
+        </div>
+
+    </div>
+
+    <div class="test-progress-track"
+         role="progressbar"
+         aria-label="Questions answered"
+         aria-valuemin="0"
+         aria-valuemax="20"
+         aria-valuenow="0">
+
+        <div id="test-progress-fill"></div>
+
+    </div>
+
+    <div class="test-panel">
+
+        <span class="lesson-number" id="question-label">
+            QUESTION 01
+        </span>
+
+        <h2 id="question-text">
+            Your question will appear here.
+        </h2>
+
+        <!-- DATA HANDLING QUESTION CHART OR DIAGRAM -->
+
+        <div id="question-diagram"
+             class="geometry-diagram"
+             hidden>
+        </div>
+
+        <div id="answer-options"></div>
+
+        <div class="test-navigation">
+
+            <button id="previous-question"
+                    class="test-secondary-button">
+                ← Previous
+            </button>
+
+            <button id="next-question"
+                    class="test-primary-button">
+                Next Question →
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="test-panel">
+
+        <h3>Question Navigator</h3>
+
+        <p>
+            Select a question number to revisit or change your answer.
+        </p>
+
+        <div id="question-navigator"></div>
+
+        <button id="submit-test"
+                class="test-submit-button">
+            Finish &amp; Submit Test
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TEST RESULTS -->
+
+<section class="arithmetic-container"
+         id="test-results"
+         hidden>
+
+    <div class="test-results-panel">
+
+        <h2>🏆 Your Maths Hero Results</h2>
+
+        <div id="achievement-icon">⭐</div>
+
+        <h2 id="achievement-title"></h2>
+
+        <div id="result-score"></div>
+
+        <div id="result-percentage"></div>
+
+        <p id="result-message"></p>
+
+        <div class="test-start-buttons">
+
+            <button id="review-answers"
+                    class="test-primary-button">
+                Review Answers &amp; Solutions
+            </button>
+
+            <button id="restart-test"
+                    class="test-secondary-button">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ANSWERS AND WORKED SOLUTIONS -->
+
+<section class="arithmetic-container"
+         id="test-review"
+         hidden>
+
+    <h2>Answers &amp; Worked Solutions</h2>
+
+    <p class="arithmetic-intro">
+        Review your answers, study the charts, graphs and tables
+        and learn from any mistakes. Every challenge helps you
+        become a stronger mathematician and a better data detective.
+    </p>
+
+    <div id="review-content"></div>
+
+</section>
+
+
+<!-- MOTIVATION -->
+
+<section class="hero juniors-motivation">
+
+    <h2>Every Great Hero Starts Somewhere!</h2>
+
+    <p>
+        Keep learning, keep practising and never stop believing
+        in your ability to succeed.
+        Every chart you interpret, every pattern you discover
+        and every data challenge you solve brings you one step
+        closer to becoming a Maths Hero.
+    </p>
+
+    <a href="/juniors/maths/data-handling/"
+       class="cta-button">
+        Return to Data Handling
+    </a>
+
+</section>
+
+</main>
+
+
+<footer class="footer">
+
+    <p>
+        © Zero to Hero Juniors — Building Tomorrow's Heroes.
+    </p>
+
+    <p>
+        Original educational practice materials.
+        Not official examination papers.
+        Practice scores do not predict grammar school admission.
+    </p>
+
+    <p>
+        <a href="/">Home</a> ·
+        <a href="/juniors/">Juniors</a> ·
+        <a href="/juniors/maths/">Maths</a> ·
+        <a href="/juniors/maths/data-handling/">Data Handling</a>
+    </p>
+
+</footer>
+
+</body>
+</html>
