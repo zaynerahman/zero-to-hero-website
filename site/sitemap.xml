@@ -153,4 +153,17 @@
     <priority>0.8</priority>
   </url>
 
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/ratio/</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
+  <url>
+    <loc>https://www.zerotohero.training/juniors/maths/ratio/test-01</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+
 </urlset>
