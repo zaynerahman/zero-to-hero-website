@@ -17,6 +17,59 @@
 <link rel="stylesheet" href="/style.css">
 <link rel="stylesheet" href="/juniors/css/juniors.css">
 
+<style>
+
+@media (min-width: 1450px) {
+
+    #maths-practice {
+        max-width: 1600px;
+        width: 95%;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    #maths-practice .course-grid {
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        gap: 20px;
+        max-width: 100%;
+        align-items: stretch;
+    }
+
+}
+
+</style>
+<style>
+
+@media (min-width: 1450px) {
+
+    #maths-practice .course-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+        box-sizing: border-box;
+    }
+
+    #maths-practice .course-card > p:first-of-type {
+        min-height: 60px;
+    }
+
+    #maths-practice .course-card > div:last-child {
+        margin-top: auto;
+    }
+
+    #maths-practice .juniors-subject-button {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 68px;
+        box-sizing: border-box;
+        text-align: center;
+    }
+
+}
+
+</style>
 </head>
 
 <body class="juniors-page juniors-maths-page">
@@ -689,13 +742,37 @@
                 Challenging mixed-topic exam-style questions.
             </p>
 
-            <span class="juniors-coming-soon">
-                Coming Soon
-            </span>
+            <p>
+                📝 50 Questions<br>
+                ⏱️ 50 Minutes<br>
+                📚 10 Topics<br>
+                ✅ Fully Worked Solutions
+            </p>
+
+            <div style="display: flex; flex-direction: column;
+                        gap: 12px; width: 100%;">
+
+                <a href="/juniors/maths/practice-papers/paper-05-test.html"
+                   class="juniors-subject-button">
+                    🚀 Start Interactive Test
+                </a>
+
+                <a href="/juniors/maths/practice-papers/paper-05.html"
+                   class="juniors-subject-button">
+                    🖨️ Printable Practice Paper
+                </a>
+
+                <a href="/juniors/maths/practice-papers/paper-05-answers.html"
+                   class="juniors-subject-button">
+                    📖 Answers &amp; Worked Solutions
+                </a>
+
+            </div>
 
         </div>
 
-    </div>
+
+        </div>
 
 </section>
 
@@ -972,5 +1049,8 @@
 
 </body>
 </html>
+
+
+
 
 
