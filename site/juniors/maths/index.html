@@ -70,6 +70,69 @@
 }
 
 </style>
+<style id="maths-level-card-styles">
+
+#maths-levels .course-grid {
+    align-items: stretch;
+}
+
+#maths-levels .course-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+#maths-levels .course-card h3 {
+    min-height: 55px;
+}
+
+#maths-levels .course-card > p:first-of-type {
+    min-height: 90px;
+}
+
+#maths-levels .course-card > p:nth-of-type(2) {
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+#maths-levels .juniors-subject-button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    min-height: 58px;
+    margin-top: auto;
+    box-sizing: border-box;
+    text-align: center;
+}
+
+#maths-levels .course-card:nth-child(1) {
+    border-top-color: #16834b;
+}
+
+#maths-levels .course-card:nth-child(2) {
+    border-top-color: #3458ce;
+}
+
+#maths-levels .course-card:nth-child(3) {
+    border-top-color: #8146bc;
+}
+
+#maths-levels .course-card:nth-child(4) {
+    border-top-color: #e5b400;
+}
+
+@media (max-width: 700px) {
+
+    #maths-levels .course-card h3,
+    #maths-levels .course-card > p:first-of-type {
+        min-height: auto;
+    }
+
+}
+
+</style>
 </head>
 
 <body class="juniors-page juniors-maths-page">
@@ -337,59 +400,127 @@
     <h2>Choose Your Learning Level</h2>
 
     <p class="section-intro">
-        Progress at your own pace, from building
-        essential foundations to tackling challenging
-        11 Plus exam-style questions.
+        Progress at your own pace with structured learning
+        pathways, interactive activities, personalised
+        progress tracking and Maths Hero achievements.
     </p>
 
     <div class="course-grid">
 
+
+        <!-- LEVEL 1 -->
+
         <div class="course-card">
+
             <h3>🟢 Level 1 — Foundation</h3>
+
             <p>
                 Build confidence with essential
                 mathematical skills.
             </p>
-            <p>Suggested age: 8–9</p>
-            <span class="juniors-coming-soon">
-                Coming Soon
-            </span>
+
+            <p>
+                🎯 Ages 8–9<br>
+                📅 4-Week Learning Plan<br>
+                📚 4 Core Topics<br>
+                📝 Practice Paper 1<br>
+                🥉 Bronze Achievement
+            </p>
+
+            <a href="/juniors/maths/levels/foundation.html"
+               class="juniors-subject-button">
+
+                🚀 Start Level 1
+
+            </a>
+
         </div>
 
+
+        <!-- LEVEL 2 -->
+
         <div class="course-card">
+
             <h3>🔵 Level 2 — Developing</h3>
+
             <p>
                 Strengthen your knowledge and tackle
                 more challenging calculations.
             </p>
-            <p>Suggested age: 9–10</p>
-            <span class="juniors-coming-soon">
-                Coming Soon
-            </span>
+
+            <p>
+                🎯 Ages 9–10<br>
+                📅 4-Week Learning Plan<br>
+                📚 4 Core Topics<br>
+                📝 Practice Paper 2<br>
+                🥈 Silver Achievement
+            </p>
+
+            <a href="/juniors/maths/levels/developing.html"
+               class="juniors-subject-button">
+
+                🚀 Start Level 2
+
+            </a>
+
         </div>
 
+
+        <!-- LEVEL 3 -->
+
         <div class="course-card">
+
             <h3>🟣 Level 3 — Advanced</h3>
+
             <p>
                 Develop advanced problem-solving
                 and mathematical reasoning skills.
             </p>
-            <p>Suggested age: 10–11</p>
-            <span class="juniors-coming-soon">
-                Coming Soon
-            </span>
+
+            <p>
+                🎯 Ages 10–11<br>
+                📅 4-Week Learning Plan<br>
+                📚 4 Core Topics<br>
+                📝 Practice Papers 3 &amp; 4<br>
+                🥇 Gold Achievement
+            </p>
+
+            <a href="/juniors/maths/levels/advanced.html"
+               class="juniors-subject-button">
+
+                🚀 Start Level 3
+
+            </a>
+
         </div>
 
+
+        <!-- LEVEL 4 -->
+
         <div class="course-card">
+
             <h3>🏆 Level 4 — Exam Ready</h3>
+
             <p>
                 Challenge yourself with timed,
                 mixed-topic exam-style questions.
             </p>
-            <p>Final 11 Plus preparation</p>
-            <span class="juniors-coming-soon">
-                Coming Soon
-            </span>
+
+            <p>
+                🎯 Ages 10–11<br>
+                📅 4-Week Revision Plan<br>
+                📚 All 8 Core Topics<br>
+                📝 Practice Papers 4 &amp; 5<br>
+                🏆 Ultimate Achievement
+            </p>
+
+            <a href="/juniors/maths/levels/exam-ready.html"
+               class="juniors-subject-button">
+
+                🚀 Start Level 4
+
+            </a>
+
         </div>
 
     </div>
@@ -1049,6 +1180,7 @@
 
 </body>
 </html>
+
 
 
 
