@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free 11 Plus Maths Fractions, Decimals &amp; Percentages Interactive Test | Zero to Hero Juniors</title>
+
+<meta name="description" content="Challenge your 11 Plus Maths skills with a free interactive Fractions, Decimals and Percentages test featuring 20 mixed questions, automatic marking and worked solutions.">
+
+<link rel="canonical" href="https://www.zerotohero.training/juniors/maths/fractions/test-04">
+
+<link rel="icon" type="image/png" href="/images/favicon.png">
+
+<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/juniors/css/juniors.css">
+
+<script src="/juniors/maths/fractions/test-04.js" defer></script>
+
+</head>
+
+<body class="juniors-page juniors-maths-page arithmetic-page maths-test-page">
+
+<header class="topbar">
+
+    <div class="topbar-left">
+        <img class="juniors-hero-img maths-hero-img"
+             src="/juniors/images/JuniorsMathsHero.png"
+             alt="Ibrahim and Sophia - Maths Superheroes">
+    </div>
+
+    <div class="topbar-center">
+
+        <div class="brand-badge">
+            <img class="brand-badge-img"
+                 src="/juniors/images/ZerotoHeroJuniorsBadge.png"
+                 alt="Zero to Hero Juniors badge">
+        </div>
+
+        <p class="main-tagline">
+            Building Tomorrow's Heroes — Learn, Practise, Believe and Achieve
+        </p>
+
+    </div>
+
+    <nav class="topbar-right" aria-label="Main navigation">
+
+        <a href="/">Home</a>
+        <a href="/juniors/">Juniors</a>
+        <a href="/juniors/maths/">Maths</a>
+        <a href="/juniors/maths/fractions/">Fractions, Decimals &amp; Percentages</a>
+
+    </nav>
+
+</header>
+
+<main>
+
+<!-- TEST INTRODUCTION -->
+
+<section class="hero juniors-intro maths-intro">
+
+    <span class="juniors-label">
+        INTERACTIVE MATHS TEST 04
+    </span>
+
+    <h1>Fractions, Decimals &amp; Percentages Test</h1>
+
+    <h2>Are You Ready for the Ultimate Maths Hero Challenge?</h2>
+
+  <p>
+    Join Ibrahim, Sophia and Amelia on the ultimate mathematical
+    mission. Combine your knowledge of fractions, decimals
+    and percentages to solve challenging calculations,
+    conversions and exam-style problems.
+    Have you got what it takes to become a Legendary Maths Hero?
+</p>
+
+    <div class="test-information">
+
+        <span>📝 20 Questions</span>
+        <span>⏱️ 25 Minutes</span>
+        <span>🎯 Ages 9–11</span>
+        <span>⭐ Intermediate to Advanced</span>
+        <span>🏆 Instant Results</span>
+
+    </div>
+
+</section>
+
+
+<!-- TEST INSTRUCTIONS -->
+
+<section class="arithmetic-container" id="test-start">
+
+    <div class="test-panel">
+
+        <h2>📋 Your Mission Instructions</h2>
+
+        <ul class="test-instructions">
+
+            <li>Answer 20 multiple-choice maths questions.</li>
+
+<li>
+    Questions cover fractions, decimals, percentages,
+    conversions, comparisons and multi-step exam-style
+    word problems.
+</li>
+            <li>Select one answer for each question.</li>
+
+            <li>You have 25 minutes to complete the timed test.</li>
+
+            <li>You can move backwards and forwards between questions.</li>
+
+            <li>Try to complete the test without a calculator.</li>
+
+            <li>Each correct answer earns one mark.</li>
+
+            <li>There are no deductions for incorrect answers.</li>
+
+            <li>Review your results and worked solutions at the end.</li>
+
+        </ul>
+
+   <div class="hero-tip">
+    ⭐ Hero Tip: Convert fractions, decimals and percentages
+    into the same format when comparing values.
+    Break complicated problems into smaller steps and
+    always check whether your final answer makes sense.
+</div>
+
+        <div class="test-start-buttons">
+
+            <button id="start-test"
+                    class="test-primary-button"
+                    disabled>
+                🚀 Start Timed Test
+            </button>
+
+            <button id="start-untimed-test"
+                    class="test-secondary-button"
+                    disabled>
+                Practise Without Timer
+            </button>
+
+        </div>
+
+        <p class="test-note">
+            No registration required. Your answers are processed
+            within your browser.
+        </p>
+
+    </div>
+
+</section>
+
+
+<!-- INTERACTIVE TEST AREA -->
+
+<section class="arithmetic-container"
+         id="test-area"
+         hidden>
+
+    <div class="test-status-bar">
+
+        <div>
+            <strong>Question</strong>
+            <span id="question-counter">1 of 20</span>
+        </div>
+
+        <div>
+            <strong>Answered</strong>
+            <span id="answered-counter">0 of 20</span>
+        </div>
+
+        <div>
+            <strong>Time Remaining</strong>
+            <span id="test-timer">25:00</span>
+        </div>
+
+    </div>
+
+    <div class="test-progress-track"
+         role="progressbar"
+         aria-label="Questions answered"
+         aria-valuemin="0"
+         aria-valuemax="20"
+         aria-valuenow="0">
+
+        <div id="test-progress-fill"></div>
+
+    </div>
+
+    <div class="test-panel">
+
+        <span class="lesson-number" id="question-label">
+            QUESTION 01
+        </span>
+
+        <h2 id="question-text">
+            Your question will appear here.
+        </h2>
+
+        <div id="answer-options"></div>
+
+        <div class="test-navigation">
+
+            <button id="previous-question"
+                    class="test-secondary-button">
+                ← Previous
+            </button>
+
+            <button id="next-question"
+                    class="test-primary-button">
+                Next Question →
+            </button>
+
+        </div>
+
+    </div>
+
+    <div class="test-panel">
+
+        <h3>Question Navigator</h3>
+
+        <p>
+            Select a question number to revisit or change your answer.
+        </p>
+
+        <div id="question-navigator"></div>
+
+        <button id="submit-test"
+                class="test-submit-button">
+            Finish &amp; Submit Test
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- TEST RESULTS -->
+
+<section class="arithmetic-container"
+         id="test-results"
+         hidden>
+
+    <div class="test-results-panel">
+
+        <h2>🏆 Your Maths Hero Results</h2>
+
+        <div id="achievement-icon">⭐</div>
+
+        <h2 id="achievement-title"></h2>
+
+        <div id="result-score"></div>
+
+        <div id="result-percentage"></div>
+
+        <p id="result-message"></p>
+
+        <div class="test-start-buttons">
+
+            <button id="review-answers"
+                    class="test-primary-button">
+                Review Answers &amp; Solutions
+            </button>
+
+            <button id="restart-test"
+                    class="test-secondary-button">
+                Try Again
+            </button>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ANSWERS AND WORKED SOLUTIONS -->
+
+<section class="arithmetic-container"
+         id="test-review"
+         hidden>
+
+    <h2>Answers &amp; Worked Solutions</h2>
+
+    <p class="arithmetic-intro">
+        Review your answers and learn from any mistakes.
+        Every challenge helps you become a stronger mathematician.
+    </p>
+
+    <div id="review-content"></div>
+
+</section>
+
+
+<!-- MOTIVATION -->
+
+<section class="hero juniors-motivation">
+
+    <h2>Every Great Hero Starts Somewhere!</h2>
+
+    <p>
+        Keep learning, keep practising and never stop believing
+        in your ability to succeed.
+        Every mathematical challenge you master brings you one step closer
+        to becoming a Maths Hero.
+    </p>
+
+    <a href="/juniors/maths/fractions/"
+       class="cta-button">
+        Return to Fractions, Decimals &amp; Percentages
+    </a>
+
+</section>
+
+</main>
+
+
+<footer class="footer">
+
+    <p>
+        © Zero to Hero Juniors — Building Tomorrow's Heroes.
+    </p>
+
+    <p>
+        Original educational practice materials.
+        Not official examination papers.
+        Practice scores do not predict grammar school admission.
+    </p>
+
+    <p>
+        <a href="/">Home</a> ·
+        <a href="/juniors/">Juniors</a> ·
+        <a href="/juniors/maths/">Maths</a> ·
+        <a href="/juniors/maths/fractions/">Fractions, Decimals &amp; Percentages</a>
+    </p>
+
+</footer>
+
+</body>
+</html>
