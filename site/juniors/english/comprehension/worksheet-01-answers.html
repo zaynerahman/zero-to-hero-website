@@ -1,0 +1,736 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>Reading Comprehension Worksheet 01 Answers | Zero to Hero Juniors</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f3fc;
+    font-family: Arial, sans-serif;
+    color: #202c48;
+}
+
+.toolbar {
+    text-align: center;
+    padding: 22px;
+}
+
+.toolbar a,
+.toolbar button {
+    display: inline-block;
+    background: #542a8c;
+    color: white;
+    padding: 14px 22px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.page {
+    width: 210mm;
+    max-width: 100%;
+    min-height: 297mm;
+    background: white;
+    margin: 25px auto;
+    padding: 16mm;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.brand {
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #6732a4;
+}
+
+h1 {
+    text-align: center;
+    color: #392361;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+h2 {
+    color: #542a8c;
+    font-size: 21px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 17px;
+}
+
+.story-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #542a8c;
+    margin: 22px 0;
+}
+
+.exam-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    background: #f1e9ff;
+    border: 1px solid #d4c0ef;
+    border-radius: 12px;
+    margin: 25px 0;
+    font-weight: bold;
+}
+
+.student-details {
+    line-height: 3;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    padding: 20px;
+    border: 2px solid #8146bc;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+.instructions h2 {
+    margin-top: 0;
+}
+
+.section-title {
+    background: #f0e7ff;
+    border-left: 5px solid #8146bc;
+    padding: 12px 15px;
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.story {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #282433;
+}
+
+.story p {
+    margin: 0 0 15px;
+}
+
+.paragraph-number {
+    color: #7540ae;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.question {
+    padding: 14px 0;
+    break-inside: avoid;
+}
+
+.question-number {
+    color: #6732a4;
+    font-weight: bold;
+}
+
+.question-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.answer-line {
+    height: 25px;
+    border-bottom: 1px dotted #818b9e;
+}
+
+.skill {
+    display: inline-block;
+    font-size: 12px;
+    color: #6732a4;
+    background: #f3ecff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.solution {
+    padding: 12px 0;
+    font-size: 15px;
+    line-height: 1.55;
+    border-bottom: 1px solid #ddd;
+    break-inside: avoid;
+}
+
+.solution strong {
+    color: #176b3a;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.tip {
+    background: #f5efff;
+    border-left: 5px solid #8146bc;
+    border-radius: 8px;
+    padding: 17px;
+    margin: 22px 0;
+    line-height: 1.6;
+}
+
+.score {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #8146bc;
+    border-radius: 12px;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th {
+    background: #f0e7ff;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #d3c9e2;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 18px;
+    font-size: 12px;
+    color: #666;
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+
+    body {
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .toolbar {
+        display: none;
+    }
+
+    .page {
+        margin: 0;
+        min-height: 296mm;
+        box-shadow: none;
+        break-after: page;
+    }
+
+    .page:last-child {
+        break-after: auto;
+    }
+
+    .story {
+        font-size: 12pt;
+        line-height: 1.6;
+    }
+
+    .question {
+        padding: 10px 0;
+    }
+
+    .solution {
+        font-size: 10.5pt;
+        line-height: 1.4;
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .page {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .story {
+        font-size: 17px;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="toolbar">
+
+    <a href="/juniors/english/comprehension/">
+        ← Back to Comprehension
+    </a>
+
+    <a href="worksheet-01.html">
+        View Worksheet
+    </a>
+
+    <button onclick="window.print()">
+        Print / Save as PDF
+    </button>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        ZERO TO HERO JUNIORS
+    </div>
+
+    <h1>Reading Comprehension Worksheet 01</h1>
+
+    <h2 class="story-title">The Secret of the Silver Key</h2>
+
+    <div class="subtitle">
+        Answers and Detailed Explanations
+    </div>
+
+    <div class="instructions" style="margin-top:25px;">
+
+        <h2>Parent and Teacher Marking Guide</h2>
+
+        <ul>
+
+            <li>Award one mark for each correct answer.</li>
+
+            <li>Maximum score: 20 marks.</li>
+
+            <li>Accept alternative wording that communicates the same meaning.</li>
+
+            <li>Accept sensible interpretations supported by textual evidence.</li>
+
+            <li>Where evidence is requested, require relevant supporting detail.</li>
+
+            <li>Review incorrect answers together.</li>
+
+        </ul>
+
+    </div>
+
+    <h2 class="section-title">Skill Performance Tracker</h2>
+
+    <table>
+
+        <tr>
+            <th>Skill</th>
+            <th>Questions</th>
+            <th>Score</th>
+        </tr>
+
+        <tr>
+            <td>Retrieval</td>
+            <td>1–5</td>
+            <td>___ / 5</td>
+        </tr>
+
+        <tr>
+            <td>Vocabulary</td>
+            <td>6–9</td>
+            <td>___ / 4</td>
+        </tr>
+
+        <tr>
+            <td>Inference</td>
+            <td>10–14</td>
+            <td>___ / 5</td>
+        </tr>
+
+        <tr>
+            <td>Language Techniques</td>
+            <td>15–17</td>
+            <td>___ / 3</td>
+        </tr>
+
+        <tr>
+            <td>Interpretation</td>
+            <td>18–20</td>
+            <td>___ / 3</td>
+        </tr>
+
+    </table>
+
+    <div class="score">
+
+        Total: _____ / 20 &nbsp; Percentage: _____ %
+
+    </div>
+
+    <p>Multiply the total score by 5 to calculate the percentage.</p>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 1 of 5</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        ANSWERS AND EXPLANATIONS
+    </div>
+
+    <h2 class="section-title">
+        Questions 1 – 5
+    </h2>
+
+    <div class="solution">
+
+        <div class="skill">Retrieval</div>
+
+        <p><b>1. Where was the house situated?</b></p>
+
+        <strong>Suggested answer: At the end of a narrow country lane.</strong>
+
+        <p>Paragraph 2 directly describes the position of the house.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Retrieval</div>
+
+        <p><b>2. When was Amelia helping her grandmother clear the attic?</b></p>
+
+        <strong>Suggested answer: On the first Saturday of the summer holidays.</strong>
+
+        <p>Paragraph 3 provides the exact day and time of year.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Retrieval</div>
+
+        <p><b>3. What colour was the blanket covering the wooden chest?</b></p>
+
+        <strong>Suggested answer: Faded green.</strong>
+
+        <p>Paragraph 5 describes the chest beneath a faded green blanket.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Retrieval</div>
+
+        <p><b>4. What time was displayed on the stopped clock?</b></p>
+
+        <strong>Suggested answer: Twenty minutes past four, or 4:20.</strong>
+
+        <p>Paragraph 9 states that the clock hands had stopped at twenty minutes past four.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Retrieval</div>
+
+        <p><b>5. Name two objects Amelia found inside the wooden chest.</b></p>
+
+        <strong>Suggested answer: Any two of photographs, letters, a compass or a wooden model ship.</strong>
+
+        <p>Paragraph 14 lists the contents of the chest. Both named objects must be correct.</p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 2 of 5</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        ANSWERS AND EXPLANATIONS
+    </div>
+
+    <h2 class="section-title">
+        Questions 6 – 10
+    </h2>
+
+    <div class="solution">
+
+        <div class="skill">Vocabulary</div>
+
+        <p><b>6. What does the word enormous mean in paragraph 2?</b></p>
+
+        <strong>Suggested answer: Extremely large or very big.</strong>
+
+        <p>The word describes the impressive size of the oak trees.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Vocabulary</div>
+
+        <p><b>7. What does identical mean in paragraph 10?</b></p>
+
+        <strong>Suggested answer: Exactly the same.</strong>
+
+        <p>The silver moon on the clock matches the moon on the wooden chest.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Vocabulary</div>
+
+        <p><b>8. What does delicate suggest about the silver key in paragraph 11?</b></p>
+
+        <strong>Suggested answer: It was fine, small or easily damaged.</strong>
+
+        <p>The adjective suggests that the key needed careful handling.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Vocabulary</div>
+
+        <p><b>9. What does effortlessly mean in paragraph 14?</b></p>
+
+        <strong>Suggested answer: Easily or without difficulty.</strong>
+
+        <p>The key turned smoothly without Amelia needing to use much force.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Inference</div>
+
+        <p><b>10. Why might Grandma have stopped smiling when Amelia discovered the chest?</b></p>
+
+        <strong>Suggested answer: The chest probably reminded her of her grandfather and their shared memories.</strong>
+
+        <p>Her sudden silence and change of expression suggest a strong emotional connection.</p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 3 of 5</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        ANSWERS AND EXPLANATIONS
+    </div>
+
+    <h2 class="section-title">
+        Questions 11 – 15
+    </h2>
+
+    <div class="solution">
+
+        <div class="skill">Inference</div>
+
+        <p><b>11. Why did Amelia suspect that the clock might be connected to the chest?</b></p>
+
+        <strong>Suggested answer: Both objects displayed an identical silver moon.</strong>
+
+        <p>The matching symbols provide a clue that the two objects are connected.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Inference</div>
+
+        <p><b>12. How do we know Amelia was excited when she discovered the key? Give evidence.</b></p>
+
+        <strong>Suggested answer: Her heart was described as beating wildly like a drum.</strong>
+
+        <p>The description of her heartbeat suggests excitement or nervous anticipation.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Inference</div>
+
+        <p><b>13. Why did Grandma become tearful when she saw the model ship?</b></p>
+
+        <strong>Suggested answer: It reminded her of the time she spent building it with her husband.</strong>
+
+        <p>Paragraph 16 reveals that the ship was an unfinished project they had shared.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Inference</div>
+
+        <p><b>14. What does Amelia&#39;s suggestion about having six weeks tell us about her character?</b></p>
+
+        <strong>Suggested answer: She is thoughtful, caring and willing to help her grandmother.</strong>
+
+        <p>She recognises the importance of the ship and suggests they finish it together.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Language Techniques</div>
+
+        <p><b>15. Which language technique is used when the branches are compared to long, crooked fingers?</b></p>
+
+        <strong>Suggested answer: Simile.</strong>
+
+        <p>The author uses the word like to compare the branches to fingers.</p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 4 of 5</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        ANSWERS AND EXPLANATIONS
+    </div>
+
+    <h2 class="section-title">
+        Questions 16 – 20
+    </h2>
+
+    <div class="solution">
+
+        <div class="skill">Language Techniques</div>
+
+        <p><b>16. Identify the language technique in the phrase Her heart was a drum.</b></p>
+
+        <strong>Suggested answer: Metaphor.</strong>
+
+        <p>The heart is directly described as a drum to emphasise the strength of its beating.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Language Techniques</div>
+
+        <p><b>17. Why does the author use the word Click in paragraph 11?</b></p>
+
+        <strong>Suggested answer: To imitate the sound of the compartment opening.</strong>
+
+        <p>This is onomatopoeia. It helps the reader imagine the sound and adds excitement.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Interpretation</div>
+
+        <p><b>18. What does the grandfather mean by the greatest treasures being the memories we make together?</b></p>
+
+        <strong>Suggested answer: Shared experiences and memories can be more valuable than expensive possessions.</strong>
+
+        <p>The chest contains personal objects connected to family experiences rather than money or jewels.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Interpretation</div>
+
+        <p><b>19. How does the atmosphere change between the beginning and end of the story?</b></p>
+
+        <strong>Suggested answer: It changes from mysterious and slightly unsettling to warm and hopeful.</strong>
+
+        <p>The opening describes darkness and strange noises. The ending includes laughter, sunlight and a shared plan.</p>
+
+    </div>
+
+    <div class="solution">
+
+        <div class="skill">Interpretation</div>
+
+        <p><b>20. What is the main message of the story? Support your answer with an example.</b></p>
+
+        <strong>Suggested answer: Family memories and spending time together are valuable.</strong>
+
+        <p>Amelia offers to continue the unfinished ship with her grandmother, creating an opportunity to make new memories together.</p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 5 of 5</span>
+
+    </div>
+
+</div>
+</body></html>

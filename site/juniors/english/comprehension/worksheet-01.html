@@ -1,0 +1,1045 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+      content="width=device-width, initial-scale=1.0">
+
+<title>11 Plus Reading Comprehension Worksheet 01 | Zero to Hero Juniors</title>
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #f5f3fc;
+    font-family: Arial, sans-serif;
+    color: #202c48;
+}
+
+.toolbar {
+    text-align: center;
+    padding: 22px;
+}
+
+.toolbar a,
+.toolbar button {
+    display: inline-block;
+    background: #542a8c;
+    color: white;
+    padding: 14px 22px;
+    margin: 5px;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    text-decoration: none;
+    border: none;
+    cursor: pointer;
+}
+
+.page {
+    width: 210mm;
+    max-width: 100%;
+    min-height: 297mm;
+    background: white;
+    margin: 25px auto;
+    padding: 16mm;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+}
+
+.brand {
+    text-align: center;
+    font-size: 19px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #6732a4;
+}
+
+h1 {
+    text-align: center;
+    color: #392361;
+    font-size: 28px;
+    line-height: 1.3;
+}
+
+h2 {
+    color: #542a8c;
+    font-size: 21px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #555;
+    font-size: 17px;
+}
+
+.story-title {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 27px;
+    color: #542a8c;
+    margin: 22px 0;
+}
+
+.exam-info {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 12px;
+    padding: 18px;
+    background: #f1e9ff;
+    border: 1px solid #d4c0ef;
+    border-radius: 12px;
+    margin: 25px 0;
+    font-weight: bold;
+}
+
+.student-details {
+    line-height: 3;
+    margin-bottom: 20px;
+}
+
+.instructions {
+    padding: 20px;
+    border: 2px solid #8146bc;
+    border-radius: 12px;
+    line-height: 1.8;
+}
+
+.instructions h2 {
+    margin-top: 0;
+}
+
+.section-title {
+    background: #f0e7ff;
+    border-left: 5px solid #8146bc;
+    padding: 12px 15px;
+    font-size: 19px;
+    margin: 20px 0;
+}
+
+.story {
+    font-family: Georgia, serif;
+    font-size: 17px;
+    line-height: 1.75;
+    color: #282433;
+}
+
+.story p {
+    margin: 0 0 15px;
+}
+
+.paragraph-number {
+    color: #7540ae;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.question {
+    padding: 14px 0;
+    break-inside: avoid;
+}
+
+.question-number {
+    color: #6732a4;
+    font-weight: bold;
+}
+
+.question-text {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 10px;
+}
+
+.answer-line {
+    height: 25px;
+    border-bottom: 1px dotted #818b9e;
+}
+
+.skill {
+    display: inline-block;
+    font-size: 12px;
+    color: #6732a4;
+    background: #f3ecff;
+    padding: 5px 10px;
+    border-radius: 10px;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+.solution {
+    padding: 12px 0;
+    font-size: 15px;
+    line-height: 1.55;
+    border-bottom: 1px solid #ddd;
+    break-inside: avoid;
+}
+
+.solution strong {
+    color: #176b3a;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.tip {
+    background: #f5efff;
+    border-left: 5px solid #8146bc;
+    border-radius: 8px;
+    padding: 17px;
+    margin: 22px 0;
+    line-height: 1.6;
+}
+
+.score {
+    text-align: center;
+    padding: 20px;
+    border: 2px solid #8146bc;
+    border-radius: 12px;
+    font-size: 19px;
+    margin-top: 25px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 15px 0;
+}
+
+th {
+    background: #f0e7ff;
+}
+
+th, td {
+    padding: 12px;
+    border: 1px solid #d3c9e2;
+    text-align: center;
+    font-size: 14px;
+}
+
+.footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: auto;
+    padding-top: 18px;
+    font-size: 12px;
+    color: #666;
+}
+
+@page {
+    size: A4;
+    margin: 0;
+}
+
+@media print {
+
+    body {
+        background: white;
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+    }
+
+    .toolbar {
+        display: none;
+    }
+
+    .page {
+        margin: 0;
+        min-height: 296mm;
+        box-shadow: none;
+        break-after: page;
+    }
+
+    .page:last-child {
+        break-after: auto;
+    }
+
+    .story {
+        font-size: 12pt;
+        line-height: 1.6;
+    }
+
+    .question {
+        padding: 10px 0;
+    }
+
+    .solution {
+        font-size: 10.5pt;
+        line-height: 1.4;
+    }
+
+}
+
+@media screen and (max-width: 650px) {
+
+    .page {
+        padding: 20px;
+        min-height: auto;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+
+    .story {
+        font-size: 17px;
+    }
+
+    th, td {
+        padding: 6px;
+        font-size: 12px;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="toolbar">
+
+    <a href="/juniors/english/comprehension/">
+        ← Back to Comprehension
+    </a>
+
+    <a href="worksheet-01-answers.html">
+        View Answers
+    </a>
+
+    <button onclick="window.print()">
+        Print / Save as PDF
+    </button>
+
+</div>
+
+
+<!-- PAGE 1 -->
+
+<div class="page">
+
+    <div class="brand">
+        ZERO TO HERO JUNIORS
+    </div>
+
+    <h1>
+        11 Plus English<br>
+        Reading Comprehension
+    </h1>
+
+    <div class="subtitle">
+        Worksheet 01 — Foundation to Intermediate
+    </div>
+
+    <h2 class="story-title">
+        The Secret of the Silver Key
+    </h2>
+
+    <div class="exam-info">
+
+        <span>20 Questions</span>
+        <span>30 Minutes</span>
+        <span>20 Marks</span>
+
+    </div>
+
+    <div class="student-details">
+
+        <strong>Name:</strong>
+        _______________________________________
+
+        <br>
+
+        <strong>Date:</strong>
+        ________________________________________
+
+    </div>
+
+    <div class="instructions">
+
+        <h2>Instructions</h2>
+
+        <ol>
+
+            <li>Read the complete story carefully.</li>
+
+            <li>Answer all 20 questions.</li>
+
+            <li>Write your answers on the lines provided.</li>
+
+            <li>Use evidence from the passage when requested.</li>
+
+            <li>Each correct answer is worth one mark.</li>
+
+            <li>Check your answers if you finish early.</li>
+
+        </ol>
+
+    </div>
+
+    <div class="tip">
+
+        <strong>Amelia's Reading Tip</strong>
+
+        <p>
+            Read like a detective. Look for clues,
+            think about what characters are feeling
+            and always check what the passage actually says.
+        </p>
+
+    </div>
+
+    <div class="score">
+
+        Final Score: ______ / 20
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 1 of 7</span>
+
+    </div>
+
+</div>
+<!-- PAGE 2 -->
+
+<div class="page">
+
+    <div class="brand">
+        READING COMPREHENSION — WORKSHEET 01
+    </div>
+
+    <h2 class="story-title">
+        The Secret of the Silver Key
+    </h2>
+
+    <div class="story">
+
+        <p>
+            <span class="paragraph-number">[1]</span>
+            Amelia had always believed that her
+            grandmother's house was keeping a secret.
+            Perhaps it was the way the wooden staircase
+            groaned whenever somebody climbed it, or
+            the mysterious tapping that sometimes echoed
+            through the walls after midnight.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[2]</span>
+            The house stood at the end of a narrow
+            country lane, surrounded by enormous oak
+            trees whose branches reached towards the
+            upstairs windows like long, crooked fingers.
+            Even on the brightest summer afternoon,
+            the hallway remained cool and shadowy.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[3]</span>
+            On the first Saturday of the summer holidays,
+            Amelia was helping her grandmother clear
+            the attic. It was a dusty, crowded room
+            filled with forgotten furniture, cardboard
+            boxes and suitcases that had not travelled
+            anywhere for decades.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[4]</span>
+            “Most of these things belonged to your
+            grandfather,” Grandma explained, gently
+            brushing the dust from an old photograph.
+            “He could never bear to throw anything away.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[5]</span>
+            Amelia noticed a small wooden chest beneath
+            a faded green blanket. Its surface was
+            decorated with tiny stars, and a silver
+            moon had been carved into the centre of
+            its lid.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[6]</span>
+            “What's inside this one?” she asked.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[7]</span>
+            Grandma's smile disappeared. For a moment,
+            she remained absolutely still. Then she
+            placed the photograph carefully inside
+            a cardboard box.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[8]</span>
+            “That chest has been locked for longer
+            than I care to remember,” she replied.
+            “Your grandfather hid the key somewhere
+            safe. Unfortunately, he never told me where.”
+        </p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>Continue reading on the next page</span>
+        <span>Page 2 of 7</span>
+
+    </div>
+
+</div>
+
+
+<!-- PAGE 3 -->
+
+<div class="page">
+
+    <div class="brand">
+        THE SECRET OF THE SILVER KEY
+    </div>
+
+    <div class="story" style="margin-top:22px;">
+
+        <p>
+            <span class="paragraph-number">[9]</span>
+            That evening, Amelia could think of nothing
+            else. As she wandered through the sitting
+            room, she noticed an old grandfather clock.
+            Its golden hands had stopped at exactly
+            twenty minutes past four.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[10]</span>
+            Beneath the clock face was a small silver
+            moon. Amelia leaned closer. It was identical
+            to the moon on the wooden chest.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[11]</span>
+            She gently pressed the moon with her thumb.
+            Click! A narrow compartment sprang open,
+            revealing a delicate silver key and a folded
+            piece of yellowing paper.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[12]</span>
+            Her heart was a drum beating wildly inside
+            her chest. She unfolded the paper and read
+            the message written in neat blue ink.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[13]</span>
+            “The greatest treasures are the memories
+            we make together.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[14]</span>
+            Amelia hurried upstairs. The key turned
+            effortlessly in the lock. Inside the chest
+            were dozens of photographs, handwritten
+            letters, a small compass and an unfinished
+            wooden model of a sailing ship.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[15]</span>
+            Grandma appeared in the doorway. Her eyes
+            widened before filling with tears.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[16]</span>
+            “We were building that ship together,”
+            she whispered. “We always said we would
+            finish it one summer.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[17]</span>
+            Amelia gently lifted the model from the
+            chest and placed it between them.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[18]</span>
+            “Well,” she said, smiling, “we still have
+            six weeks.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[19]</span>
+            For the first time that evening, Grandma
+            laughed. Outside, the setting sun painted
+            the sky gold, and the old house seemed
+            a little less mysterious.
+        </p>
+
+    </div>
+
+    <div class="footer">
+
+        <span>End of reading passage</span>
+        <span>Page 3 of 7</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        THE SECRET OF THE SILVER KEY
+    </div>
+
+    <h2 class="section-title">
+        Questions 1 – 5
+    </h2>
+
+    <div class="question">
+
+        <div class="skill">Retrieval</div>
+
+        <div class="question-text">
+
+            <span class="question-number">1.</span>
+
+            Where was the house situated?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Retrieval</div>
+
+        <div class="question-text">
+
+            <span class="question-number">2.</span>
+
+            When was Amelia helping her grandmother clear the attic?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Retrieval</div>
+
+        <div class="question-text">
+
+            <span class="question-number">3.</span>
+
+            What colour was the blanket covering the wooden chest?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Retrieval</div>
+
+        <div class="question-text">
+
+            <span class="question-number">4.</span>
+
+            What time was displayed on the stopped clock?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Retrieval</div>
+
+        <div class="question-text">
+
+            <span class="question-number">5.</span>
+
+            Name two objects Amelia found inside the wooden chest.
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 4 of 7</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        THE SECRET OF THE SILVER KEY
+    </div>
+
+    <h2 class="section-title">
+        Questions 6 – 10
+    </h2>
+
+    <div class="question">
+
+        <div class="skill">Vocabulary</div>
+
+        <div class="question-text">
+
+            <span class="question-number">6.</span>
+
+            What does the word enormous mean in paragraph 2?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Vocabulary</div>
+
+        <div class="question-text">
+
+            <span class="question-number">7.</span>
+
+            What does identical mean in paragraph 10?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Vocabulary</div>
+
+        <div class="question-text">
+
+            <span class="question-number">8.</span>
+
+            What does delicate suggest about the silver key in paragraph 11?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Vocabulary</div>
+
+        <div class="question-text">
+
+            <span class="question-number">9.</span>
+
+            What does effortlessly mean in paragraph 14?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Inference</div>
+
+        <div class="question-text">
+
+            <span class="question-number">10.</span>
+
+            Why might Grandma have stopped smiling when Amelia discovered the chest?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 5 of 7</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        THE SECRET OF THE SILVER KEY
+    </div>
+
+    <h2 class="section-title">
+        Questions 11 – 15
+    </h2>
+
+    <div class="question">
+
+        <div class="skill">Inference</div>
+
+        <div class="question-text">
+
+            <span class="question-number">11.</span>
+
+            Why did Amelia suspect that the clock might be connected to the chest?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Inference</div>
+
+        <div class="question-text">
+
+            <span class="question-number">12.</span>
+
+            How do we know Amelia was excited when she discovered the key? Give evidence.
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Inference</div>
+
+        <div class="question-text">
+
+            <span class="question-number">13.</span>
+
+            Why did Grandma become tearful when she saw the model ship?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Inference</div>
+
+        <div class="question-text">
+
+            <span class="question-number">14.</span>
+
+            What does Amelia&#39;s suggestion about having six weeks tell us about her character?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Language Techniques</div>
+
+        <div class="question-text">
+
+            <span class="question-number">15.</span>
+
+            Which language technique is used when the branches are compared to long, crooked fingers?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 6 of 7</span>
+
+    </div>
+
+</div>
+
+<div class="page">
+
+    <div class="brand">
+        THE SECRET OF THE SILVER KEY
+    </div>
+
+    <h2 class="section-title">
+        Questions 16 – 20
+    </h2>
+
+    <div class="question">
+
+        <div class="skill">Language Techniques</div>
+
+        <div class="question-text">
+
+            <span class="question-number">16.</span>
+
+            Identify the language technique in the phrase Her heart was a drum.
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Language Techniques</div>
+
+        <div class="question-text">
+
+            <span class="question-number">17.</span>
+
+            Why does the author use the word Click in paragraph 11?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Interpretation</div>
+
+        <div class="question-text">
+
+            <span class="question-number">18.</span>
+
+            What does the grandfather mean by the greatest treasures being the memories we make together?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Interpretation</div>
+
+        <div class="question-text">
+
+            <span class="question-number">19.</span>
+
+            How does the atmosphere change between the beginning and end of the story?
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="question">
+
+        <div class="skill">Interpretation</div>
+
+        <div class="question-text">
+
+            <span class="question-number">20.</span>
+
+            What is the main message of the story? Support your answer with an example.
+
+        </div>
+
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+        <div class="answer-line"></div>
+
+    </div>
+
+    <div class="footer">
+
+        <span>www.zerotohero.training</span>
+        <span>Page 7 of 7</span>
+
+    </div>
+
+</div>
+</body></html>

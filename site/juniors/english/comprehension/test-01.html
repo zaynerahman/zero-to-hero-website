@@ -1,0 +1,1225 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Interactive 11 Plus Reading Comprehension Test 01 | Zero to Hero Juniors</title>
+
+<meta name="description" content="Take our free interactive 11 Plus Reading Comprehension Test 01 with 20 original questions, automatic marking and worked solutions.">
+
+<style>
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f3f5fc;
+    color: #202c48;
+}
+
+header {
+    background: #172849;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+header h1 {
+    margin: 10px 0;
+    font-size: 30px;
+}
+
+.brand {
+    color: #ffda62;
+    font-weight: bold;
+    letter-spacing: 3px;
+    font-size: 17px;
+}
+
+.container {
+    max-width: 950px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 25px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.07);
+    border-top: 5px solid #5275f5;
+}
+
+h2 {
+    color: #203768;
+}
+
+.intro {
+    text-align: center;
+}
+
+.intro p {
+    line-height: 1.8;
+}
+
+.test-info {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.info-box {
+    background: #edf2ff;
+    border-radius: 12px;
+    padding: 22px 10px;
+    text-align: center;
+}
+
+.info-box strong {
+    display: block;
+    font-size: 23px;
+    margin-bottom: 8px;
+    color: #3458ce;
+}
+
+.instructions {
+    background: #f7f9ff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: left;
+    margin: 25px 0;
+}
+
+.instructions li {
+    margin-bottom: 12px;
+    line-height: 1.5;
+}
+
+button,
+.action-button {
+    display: inline-block;
+    background: #172849;
+    color: white;
+    padding: 14px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.2s;
+    margin: 5px;
+}
+
+button:hover,
+.action-button:hover {
+    background: #3458ce;
+    transform: translateY(-2px);
+}
+
+button:disabled {
+    opacity: 0.45;
+    cursor: not-allowed;
+    transform: none;
+}
+
+.start-button {
+    background: #16834b;
+}
+
+.start-button:hover {
+    background: #106739;
+}
+
+.submit-button {
+    background: #16834b;
+}
+
+.flag-button {
+    background: #ffda62;
+    color: #332800;
+}
+
+.flag-button:hover {
+    background: #f4c83e;
+}
+
+.test-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.timer {
+    background: #172849;
+    color: white;
+    padding: 14px 22px;
+    border-radius: 12px;
+    font-size: 25px;
+    font-weight: bold;
+    font-variant-numeric: tabular-nums;
+}
+
+.timer.warning {
+    background: #b82727;
+}
+
+.progress-track {
+    height: 15px;
+    background: #e5e9f5;
+    border-radius: 20px;
+    margin: 20px 0 10px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #24a567;
+    transition: width 0.3s;
+}
+
+.progress-text {
+    color: #555;
+    font-size: 15px;
+}
+
+.topic-badge {
+    display: inline-block;
+    background: #eaf0ff;
+    color: #3458ce;
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.question-text {
+    font-size: 23px;
+    font-weight: bold;
+    line-height: 1.6;
+    margin: 25px 0;
+}
+
+.answer-option {
+    display: flex;
+    align-items: center;
+    width: 100%;
+    background: #f8faff;
+    border: 2px solid #dce3f5;
+    border-radius: 12px;
+    padding: 18px;
+    margin: 12px 0;
+    color: #202c48;
+    font-size: 18px;
+    text-align: left;
+    cursor: pointer;
+}
+
+.answer-option:hover {
+    border-color: #5275f5;
+    background: #edf2ff;
+}
+
+.answer-option.selected {
+    background: #dce7ff;
+    border-color: #3458ce;
+    color: #172849;
+}
+
+.option-letter {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    background: #3458ce;
+    color: white;
+    width: 35px;
+    height: 35px;
+    min-width: 35px;
+    border-radius: 50%;
+    margin-right: 15px;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.question-grid {
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 8px;
+    margin-top: 20px;
+}
+
+.question-number {
+    padding: 12px 0;
+    margin: 0;
+    background: #e8edf7;
+    color: #202c48;
+    border: 2px solid transparent;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+.question-number:hover {
+    background: #cbd9ff;
+}
+
+.question-number.answered {
+    background: #d4f4e2;
+    color: #12643a;
+}
+
+.question-number.flagged {
+    background: #fff0b5;
+    color: #735700;
+}
+
+.question-number.current {
+    border-color: #3458ce;
+}
+
+.legend {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+.score-circle {
+    width: 190px;
+    height: 190px;
+    margin: 25px auto;
+    border: 12px solid #5275f5;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: #f4f7ff;
+}
+
+.score-circle strong {
+    font-size: 40px;
+    color: #3458ce;
+}
+
+.score-circle span {
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+.achievement {
+    background: #fff5ce;
+    border: 2px solid #f0cd52;
+    border-radius: 15px;
+    padding: 22px;
+    font-size: 22px;
+    font-weight: bold;
+    margin: 25px 0;
+    color: #725300;
+}
+
+.topic-result {
+    margin-bottom: 20px;
+}
+
+.topic-result-header {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.topic-bar {
+    background: #e8edf7;
+    height: 14px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.topic-bar-fill {
+    height: 100%;
+    background: #24a567;
+}
+
+.review-item {
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.review-item.correct {
+    background: #eaf9ef;
+    border-left: 5px solid #24a567;
+}
+
+.review-item.incorrect {
+    background: #fff0f0;
+    border-left: 5px solid #d94646;
+}
+
+.worked-solution {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: 12px;
+}
+
+.center {
+    text-align: center;
+}
+
+.hidden {
+    display: none !important;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 15px;
+    font-size: 14px;
+    color: #606b82;
+}
+
+@media (max-width: 700px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    .container {
+        padding: 0 12px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+
+    .test-info {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .question-grid {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    .question-text {
+        font-size: 20px;
+    }
+
+    .answer-option {
+        font-size: 16px;
+        padding: 14px;
+    }
+
+    .navigation {
+        justify-content: center;
+    }
+
+    .timer {
+        font-size: 21px;
+    }
+
+}
+
+</style>
+
+<style>
+
+body {
+    background: #f6f4fc;
+}
+
+header {
+    background: linear-gradient(135deg,#291957,#6732a4);
+}
+
+.container {
+    max-width: 1500px;
+}
+
+#start-screen,
+#results-screen {
+    max-width: 1000px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.card {
+    border-top: 5px solid #8146bc;
+}
+
+h2 {
+    color: #542a8c;
+}
+
+.info-box {
+    background: #f3eaff;
+}
+
+.info-box strong {
+    color: #6732a4;
+}
+
+.instructions {
+    background: #f7f3ff;
+}
+
+.story-preview {
+    background: linear-gradient(135deg,#291957,#8146bc);
+    color: white;
+    border-radius: 18px;
+    border: 2px solid #ffda62;
+    padding: 25px;
+    margin: 25px 0;
+}
+
+.story-preview h2 {
+    color: #ffda62;
+    font-family: Georgia, serif;
+    font-size: 28px;
+}
+
+.story-preview p {
+    color: white;
+}
+
+.story-icon {
+    font-size: 55px;
+}
+
+.reading-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 25px;
+    align-items: start;
+}
+
+.reading-panel {
+    margin-bottom: 25px;
+}
+
+.reading-story {
+    max-height: 620px;
+    overflow-y: auto;
+    padding: 24px;
+    background: #fffaf0;
+    border: 1px solid #ead7ab;
+    border-radius: 12px;
+    scrollbar-color: #8146bc #eee5fa;
+}
+
+.reading-story h3 {
+    font-family: Georgia, serif;
+    color: #542a8c;
+    font-size: 25px;
+    text-align: center;
+    margin-top: 0;
+}
+
+.reading-story p {
+    font-family: Georgia, serif;
+    line-height: 1.9;
+    font-size: 18px;
+    color: #302b24;
+    margin-bottom: 22px;
+}
+
+.paragraph-number {
+    color: #8146bc;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    font-weight: bold;
+    margin-right: 8px;
+}
+
+.reading-note {
+    color: #6732a4;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 18px;
+}
+
+.reading-question-panel {
+    min-width: 0;
+}
+
+.topic-badge {
+    background: #f0e7ff;
+    color: #6732a4;
+}
+
+.answer-option {
+    background: #faf8ff;
+    border-color: #e2d9f2;
+    line-height: 1.5;
+}
+
+.answer-option:hover {
+    background: #f0e7ff;
+    border-color: #8146bc;
+    color: #202c48;
+}
+
+.answer-option.selected {
+    background: #e5d4ff;
+    border-color: #8146bc;
+}
+
+.option-letter {
+    background: #6732a4;
+}
+
+.question-number.current {
+    border-color: #8146bc;
+}
+
+.score-circle {
+    border-color: #8146bc;
+    background: #f7f2ff;
+}
+
+.score-circle strong {
+    color: #6732a4;
+}
+
+.timer {
+    background: #542a8c;
+}
+
+.timer.warning {
+    background: #b82727;
+}
+
+@media (max-width: 950px) {
+
+    .reading-layout {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .reading-story {
+        max-height: 350px;
+        padding: 18px;
+    }
+
+    .reading-story p {
+        font-size: 17px;
+    }
+
+    .reading-panel {
+        padding: 20px;
+    }
+
+    .question-text {
+        font-size: 19px;
+    }
+
+}
+
+</style>
+<style id="english-test-refinements">
+
+.story-icon {
+    filter: grayscale(100%) brightness(1.35);
+    font-size: 60px;
+}
+
+#test-screen > .card:first-child {
+    padding: 15px 30px;
+    margin-bottom: 20px;
+}
+
+#question-counter {
+    margin: 8px 0;
+}
+
+#test-screen .progress-track {
+    height: 12px;
+    margin: 12px 0 8px;
+}
+
+#test-screen .timer {
+    padding: 10px 20px;
+    font-size: 22px;
+}
+
+.reading-panel h2 {
+    margin-top: 0;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+    <div class="brand">ZERO TO HERO JUNIORS</div>
+
+    <h1>11 Plus Reading Comprehension Test 01</h1>
+
+    <p>The Secret of the Silver Key</p>
+
+</header>
+
+<main class="container">
+
+
+<!-- WELCOME SCREEN -->
+
+<section id="start-screen" class="card intro">
+
+    <h2>🏆 Ready for Your Reading Hero Challenge?</h2>
+
+    <p>
+        Join Amelia as she uncovers a mysterious
+        family secret hidden inside her grandmother's house.
+    </p>
+
+    <div class="story-preview">
+
+        <div class="story-icon">🗝️</div>
+
+        <h2>The Secret of the Silver Key</h2>
+
+        <p>
+            A forgotten wooden chest, a mysterious
+            grandfather clock and a secret waiting
+            to be discovered.
+        </p>
+
+        <p>
+            <strong>Genre:</strong> Mystery and Adventure
+        </p>
+
+    </div>
+
+    <div class="test-info">
+
+        <div class="info-box">
+            <strong>📝 20</strong>
+            Questions
+        </div>
+
+        <div class="info-box">
+            <strong>⏱️ 30</strong>
+            Minutes
+        </div>
+
+        <div class="info-box">
+            <strong>🎯 20</strong>
+            Marks
+        </div>
+
+        <div class="info-box">
+            <strong>📚 5</strong>
+            Reading Skills
+        </div>
+
+    </div>
+
+    <div class="instructions">
+
+        <h3>📋 Before You Begin</h3>
+
+        <ul>
+
+            <li>Read the complete story carefully.</li>
+
+            <li>The reading passage will remain available throughout the test.</li>
+
+            <li>Choose one correct answer from five options.</li>
+
+            <li>Each correct answer earns one mark.</li>
+
+            <li>Use evidence from the passage.</li>
+
+            <li>Refer to the numbered paragraphs when needed.</li>
+
+            <li>Flag difficult questions to review later.</li>
+
+            <li>Check your answers before submitting.</li>
+
+            <li>Review your results and explanations at the end.</li>
+
+        </ul>
+
+    </div>
+
+    <h2>Choose Your Test Mode</h2>
+
+    <button class="start-button" id="start-timed">
+        ⏱️ Start Timed Test
+    </button>
+
+    <button id="start-untimed">
+        📖 Start Untimed Practice
+    </button>
+
+    <p>
+        <strong>Timed:</strong>
+        Read the passage and complete all questions
+        within 30 minutes.
+    </p>
+
+    <p>
+        <strong>Untimed:</strong>
+        Read and answer at your own pace.
+    </p>
+
+    <hr>
+
+    <a href="worksheet-01.html" class="action-button">
+        🖨️ Printable Worksheet
+    </a>
+
+    <a href="/juniors/english/comprehension/"
+       class="action-button">
+        ← Back to Comprehension
+    </a>
+
+</section>
+<!-- INTERACTIVE TEST -->
+
+<section id="test-screen" class="hidden">
+
+    <div class="card">
+
+        <div class="test-header">
+
+            <h2 id="question-counter">
+                Question 1 of 20
+            </h2>
+
+            <div id="timer" class="timer">
+                30:00
+            </div>
+
+        </div>
+
+        <div class="progress-track">
+
+            <div id="progress-fill" class="progress-fill"></div>
+
+        </div>
+
+        <div id="progress-text" class="progress-text">
+            0 of 20 questions answered
+        </div>
+
+    </div>
+
+
+    
+<!-- READING COMPREHENSION LAYOUT -->
+
+<div class="reading-layout">
+
+    <section class="card reading-panel">
+
+        <h2>📖 Reading Passage</h2>
+
+        <div class="reading-story"
+             id="reading-story"
+             tabindex="0"
+             aria-label="Reading passage">
+
+            <h3>The Secret of the Silver Key</h3>
+
+            
+
+        <p>
+            <span class="paragraph-number">[1]</span>
+            Amelia had always believed that her
+            grandmother's house was keeping a secret.
+            Perhaps it was the way the wooden staircase
+            groaned whenever somebody climbed it, or
+            the mysterious tapping that sometimes echoed
+            through the walls after midnight.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[2]</span>
+            The house stood at the end of a narrow
+            country lane, surrounded by enormous oak
+            trees whose branches reached towards the
+            upstairs windows like long, crooked fingers.
+            Even on the brightest summer afternoon,
+            the hallway remained cool and shadowy.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[3]</span>
+            On the first Saturday of the summer holidays,
+            Amelia was helping her grandmother clear
+            the attic. It was a dusty, crowded room
+            filled with forgotten furniture, cardboard
+            boxes and suitcases that had not travelled
+            anywhere for decades.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[4]</span>
+            “Most of these things belonged to your
+            grandfather,” Grandma explained, gently
+            brushing the dust from an old photograph.
+            “He could never bear to throw anything away.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[5]</span>
+            Amelia noticed a small wooden chest beneath
+            a faded green blanket. Its surface was
+            decorated with tiny stars, and a silver
+            moon had been carved into the centre of
+            its lid.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[6]</span>
+            “What's inside this one?” she asked.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[7]</span>
+            Grandma's smile disappeared. For a moment,
+            she remained absolutely still. Then she
+            placed the photograph carefully inside
+            a cardboard box.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[8]</span>
+            “That chest has been locked for longer
+            than I care to remember,” she replied.
+            “Your grandfather hid the key somewhere
+            safe. Unfortunately, he never told me where.”
+        </p>
+
+    
+
+        <p>
+            <span class="paragraph-number">[9]</span>
+            That evening, Amelia could think of nothing
+            else. As she wandered through the sitting
+            room, she noticed an old grandfather clock.
+            Its golden hands had stopped at exactly
+            twenty minutes past four.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[10]</span>
+            Beneath the clock face was a small silver
+            moon. Amelia leaned closer. It was identical
+            to the moon on the wooden chest.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[11]</span>
+            She gently pressed the moon with her thumb.
+            Click! A narrow compartment sprang open,
+            revealing a delicate silver key and a folded
+            piece of yellowing paper.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[12]</span>
+            Her heart was a drum beating wildly inside
+            her chest. She unfolded the paper and read
+            the message written in neat blue ink.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[13]</span>
+            “The greatest treasures are the memories
+            we make together.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[14]</span>
+            Amelia hurried upstairs. The key turned
+            effortlessly in the lock. Inside the chest
+            were dozens of photographs, handwritten
+            letters, a small compass and an unfinished
+            wooden model of a sailing ship.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[15]</span>
+            Grandma appeared in the doorway. Her eyes
+            widened before filling with tears.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[16]</span>
+            “We were building that ship together,”
+            she whispered. “We always said we would
+            finish it one summer.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[17]</span>
+            Amelia gently lifted the model from the
+            chest and placed it between them.
+        </p>
+
+        <p>
+            <span class="paragraph-number">[18]</span>
+            “Well,” she said, smiling, “we still have
+            six weeks.”
+        </p>
+
+        <p>
+            <span class="paragraph-number">[19]</span>
+            For the first time that evening, Grandma
+            laughed. Outside, the setting sun painted
+            the sky gold, and the old house seemed
+            a little less mysterious.
+        </p>
+
+    
+
+        </div>
+
+        <p class="reading-note">
+            Scroll through the story to find clues
+            and check your answers.
+        </p>
+
+    </section>
+
+    <div class="reading-question-panel">
+
+        <!-- CURRENT QUESTION -->
+
+    <div class="card">
+
+        <div id="topic-badge" class="topic-badge">
+            Information Retrieval
+        </div>
+
+        <div id="question-text" class="question-text"
+             aria-live="polite">
+        </div>
+
+        <div id="answer-options"></div>
+
+        <div class="navigation">
+
+            <button id="previous-button">
+                ← Previous
+            </button>
+
+            <button id="flag-button" class="flag-button">
+                🚩 Flag Question
+            </button>
+
+            <button id="next-button">
+                Next →
+            </button>
+
+        </div>
+
+    </div>
+
+
+    
+
+    </div>
+
+</div>
+<!-- QUESTION NAVIGATION -->
+
+    <div class="card">
+
+        <h2>📋 Question Navigator</h2>
+
+        <p>
+            Select any question number to jump directly to it.
+        </p>
+
+        <div id="question-grid" class="question-grid"></div>
+
+        <div class="legend">
+
+            <span>🟢 Answered</span>
+
+            <span>⚪ Unanswered</span>
+
+            <span>🟡 Flagged</span>
+
+            <span>🔵 Current question outline</span>
+
+        </div>
+
+    </div>
+
+
+    <!-- SUBMIT TEST -->
+
+    <div class="card center">
+
+        <h2>Finished Your Test?</h2>
+
+        <p id="submission-summary"></p>
+
+        <button id="submit-button" class="submit-button">
+            ✅ Submit My Answers
+        </button>
+
+    </div>
+
+</section>
+
+
+<!-- RESULTS SCREEN -->
+
+<section id="results-screen" class="hidden">
+
+    <div class="card center">
+
+        <h2>🎉 Your English Hero Results</h2>
+
+        <div class="score-circle">
+
+            <strong id="percentage-score">0%</strong>
+
+            <span id="total-score">0 / 20</span>
+
+        </div>
+
+        <div id="achievement" class="achievement"></div>
+
+        <p id="result-message"></p>
+
+        <div class="test-info">
+
+            <div class="info-box">
+                <strong id="correct-count">0</strong>
+                Correct
+            </div>
+
+            <div class="info-box">
+                <strong id="incorrect-count">0</strong>
+                Incorrect
+            </div>
+
+            <div class="info-box">
+                <strong id="unanswered-count">0</strong>
+                Unanswered
+            </div>
+
+            <div class="info-box">
+                <strong id="time-taken">00:00</strong>
+                Time Taken
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- TOPIC PERFORMANCE -->
+
+    <div class="card">
+
+        <h2>📊 Your Reading Skill Performance</h2>
+
+        <p>
+            Discover your strongest reading skills and the areas
+            where a little more practice could help.
+        </p>
+
+        <div id="topic-results"></div>
+
+    </div>
+
+
+    <!-- PERSONALISED FEEDBACK -->
+
+    <div class="card">
+
+        <h2>💡 What Should You Practise Next?</h2>
+
+        <div id="recommendations"></div>
+
+    </div>
+
+
+    <!-- ANSWER REVIEW -->
+
+    <div class="card">
+
+        <h2>📖 Review Your Answers</h2>
+
+        <button id="show-all">
+            All Questions
+        </button>
+
+        <button id="show-incorrect">
+            Incorrect & Unanswered Only
+        </button>
+
+        <div id="answer-review"></div>
+
+    </div>
+
+
+    <!-- FINAL ACTIONS -->
+
+    <div class="card center">
+
+        <h2>🚀 Keep Building Your Reading Superpowers!</h2>
+
+        <button id="retry-button">
+            🔄 Try Again
+        </button>
+
+        <a href="worksheet-01.html" class="action-button">
+            🖨️ Printable Worksheet
+        </a>
+
+        <a href="worksheet-01-answers.html" class="action-button">
+            📖 Worked Solutions
+        </a>
+
+        <a href="/juniors/english/comprehension/" class="action-button">
+            ← Back to Comprehension
+        </a>
+
+    </div>
+
+</section>
+
+</main>
+
+<footer>
+
+    <p>© Zero to Hero Juniors | www.zerotohero.training</p>
+
+    <p>Learn. Practise. Improve. Become a English Hero.</p>
+
+</footer>
+
+<script src="test-01.js"></script>
+
+</body>
+</html>
+
